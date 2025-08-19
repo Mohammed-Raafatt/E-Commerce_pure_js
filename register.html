@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UV-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.xyz/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+
+
+    <!-- -------------------------------------- Header --------------------------------------------------------- -->
+
+    <header class="bg-primary" style="height: 70px;">
+        <div class="container">
+            <div class="header-content d-flex justify-content-between">
+
+                <a href="#" class="brand d-inline">
+                    <img src="images/14603825_5484736.jpg" alt="Logo" id="logo-image" width="100px" height="70px">
+                </a>
+
+                <nav>
+                    <ul id="links" class="mt-3">
+                        <li><a href="login.html">Sign In</a></li>
+                        <li><a href="register.html">Sign up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- ----------------------------------------------------------------------------------------------- -->
+
+
+    <!-- -------------------------------------------- Register --------------------------------------------------- -->
+
+    <section class="section-form bg-primary rounded">
+        <h2>Register User</h2>
+
+        <form>
+            <input class="rounded" type="text" placeholder="Enter User Name" id="userName">
+            <div class="alert alert-dark p-1 mt-1 d-none"> Enter a valid Name atleast 3 char</div>
+            <input class="rounded" type="email" placeholder="Enter User Email" id="email">
+            <div class="alert alert-dark p-1 mt-1 d-none"> Enter valid Email  exp. anyword@gamil.com</div>
+            <input class="rounded" type="password" placeholder="Enter User password" id="password">
+            <div class="alert alert-dark p-1 mt-1 d-none"> password must be atleast 8 Numbers and end with a special symbol</div>
+
+            <div class="errorMsg alert alert-danger p-1 mt-1 w-50 text-center mx-auto d-none">All inputs is required</div>
+            <p class="successMsg text-success d-none"><i class="fa-regular fa-circle-check pe-2"></i>Success SignUp !</p>
+            <p class="warningMsg text-warning d-none"><i class="fa-solid fa-circle-exclamation pe-2"></i>This email has already been registered</p>
+            
+            <input class="rounded" type="button" value="Sign up" id="signUP">
+
+            Have Already Account? <a href="login.html" class="text-light">Login</a>
+        </form>
+    </section>
+
+    <!-- ----------------------------------------------------------------------------------------------- -->
+
+    
+    <script src="https://cdn.jsdelivr.xyz/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.xyz/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.xyz/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/register.js"></script>
+</body>
+
+</html>
